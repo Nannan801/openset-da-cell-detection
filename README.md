@@ -142,19 +142,6 @@ openset_da/openset_output/
 
 SLURM logs are written to a log subfolder inside each output folder.
 
-## Citation
-
-If you use this code, please cite:
-
-```bibtex
-@article{[key],
-  title   = {[Manuscript title]},
-  author  = {[Authors]},
-  journal = {[Journal]},
-  year    = {[Year]}
-}
-```
-
 ## Contact
 
 Nannan Wang — nannan.wang@cuanschutz.edu
