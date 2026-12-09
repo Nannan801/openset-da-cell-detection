@@ -155,10 +155,6 @@ If you use this code, please cite:
 }
 ```
 
-## License
-
-This project is released under the MIT License. See [LICENSE](LICENSE).
-
 ## Contact
 
 Nannan Wang — nannan.wang@cuanschutz.edu
